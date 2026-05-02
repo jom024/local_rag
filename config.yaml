@@ -1,0 +1,11 @@
+storage:
+  vector_db: qdrant
+  vector_path: ./data/vectors
+
+models:
+  embed_model: batiai/qwen3-vl-embed-2b:q8
+  gen_model: qwen3:14b
+
+ingestion:
+  chunk_size: 1024
+  overlap: 128

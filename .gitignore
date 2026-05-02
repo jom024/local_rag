@@ -1,0 +1,7 @@
+# Ignore the vector database and local models
+chroma_db/
+*.bin
+*.gguf
+.venv/
+__pycache__/
+.DS_Store
